@@ -1,0 +1,23 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circle Background -->
+  <circle cx="100" cy="60" r="45" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <circle cx="100" cy="60" r="43" fill="none" stroke="#C0C0C0" stroke-width="1"/>
+  
+  <!-- Diamond at top -->
+  <g>
+    <polygon points="100,25 110,35 100,45 90,35" fill="#D4AF37"/>
+    <polygon points="100,28 108,35 100,42 92,35" fill="none" stroke="#C0C0C0" stroke-width="1"/>
+  </g>
+  
+  <!-- M and J letters -->
+  <text x="100" y="75" font-family="Georgia, serif" font-size="48" font-weight="bold" text-anchor="middle" fill="#D4AF37">MJ</text>
+  
+  <!-- Decorative line -->
+  <line x1="40" y1="120" x2="160" y2="120" stroke="#D4AF37" stroke-width="2"/>
+  
+  <!-- MUSKAN text -->
+  <text x="100" y="155" font-family="Georgia, serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#D4AF37" letter-spacing="2">MUSKAN</text>
+  
+  <!-- JEWELLERS text -->
+  <text x="100" y="180" font-family="Georgia, serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#C0C0C0" letter-spacing="1">JEWELLERS</text>
+</svg>
